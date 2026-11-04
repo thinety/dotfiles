@@ -159,6 +159,7 @@ vim.lsp.enable({
   "rust_analyzer",
   "gopls",
   "hls",
+  "ocamllsp",
   "zls",
   "clangd",
   "ty",
