@@ -233,7 +233,6 @@ else:
                 ":".join(
                     [
                         os.path.join(pi_home, ".local/bin"),
-                        os.path.join(pi_home, ".npm/bin"),
                         "/usr/bin",
                         "/usr/lib/rustup/bin",
                     ]
