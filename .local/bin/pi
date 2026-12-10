@@ -234,24 +234,12 @@ else:
                     [
                         os.path.join(pi_home, ".local/bin"),
                         "/usr/bin",
-                        "/usr/lib/rustup/bin",
                     ]
                 ),
             ],
             *["--setenv", "EDITOR", editor],
             *["--setenv", "TERM", term],
             *["--setenv", "XDG_RUNTIME_DIR", pi_rundir],
-            #
-            *[
-                "--ro-bind",
-                os.path.join(home, ".rustup"),
-                os.path.join(pi_home, ".rustup"),
-            ],
-            *[
-                "--ro-bind",
-                os.path.join(home, ".cargo/config.toml"),
-                os.path.join(pi_home, ".cargo/config.toml"),
-            ],
             #
             *[
                 "--ro-bind",
