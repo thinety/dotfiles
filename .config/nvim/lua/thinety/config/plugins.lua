@@ -70,35 +70,6 @@ local plugins = {
     end,
   },
   {
-    github("folke/noice.nvim"),
-    dependencies = {
-      { github("MunifTanjim/nui.nvim") },
-    },
-    config = function()
-      require("noice").setup({
-        cmdline = { enabled = false },
-        messages = { enabled = false },
-        popupmenu = { enabled = false },
-        lsp = {
-          signature = { auto_open = { enabled = false } },
-          override = {
-            ["vim.lsp.util.convert_input_to_markdown_lines"] = true,
-            ["vim.lsp.util.stylize_markdown"] = true,
-          },
-        },
-        views = {
-          mini = {
-            position = { row = -2 },
-          },
-          hover = {
-            border = { padding = { 1, 2 } },
-            position = { row = 2 },
-          },
-        },
-      })
-    end,
-  },
-  {
     github("folke/snacks.nvim"),
     config = function()
       local snacks = require("snacks")

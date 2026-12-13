@@ -39,3 +39,5 @@ vim.o.fillchars = "foldopen:,foldsep: ,foldinner: ,foldclose:,fold: "
 
 vim.o.spelllang = "en"
 vim.o.spelloptions = "camel"
+
+vim.o.winborder = "rounded"
